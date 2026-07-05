@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cruz e Melo Advogados — Especialistas em Direito Previdenciário</title>
+<!-- Preview para validação — remover a linha abaixo ao publicar em produção -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Escritório especializado em direito previdenciário em Jaraguá do Sul – SC. Aposentadorias, auxílios e BPC. Restauramos a dignidade e justiça para você que teve seus direitos negados pelo INSS.">
+<link rel="icon" type="image/png" href="assets/logo-branco.png">
+
+<script src="https://cdn.tailwindcss.com/"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+
+<style>
+:root {
+  --ink: #081D33;          /* azul-noite profundo */
+  --marca: #14508F;        /* azul institucional */
+  --parede: #1D5FA5;       /* azul da parede do escritório */
+  --prata: #C3CEDA;
+  --off: #F5F7FA;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 0; }
+body {
+  background-color: var(--off);
+  color: #16222F;
+  font-family: 'Geist', sans-serif;
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+}
+.font-news { font-family: 'Newsreader', serif; }
+
+/* ---- Gradiente metálico (eco do logo em aço escovado) ---- */
+.text-aco {
+  background: linear-gradient(115deg, #8FA3B8 0%, #EAF0F6 38%, #9FB2C4 62%, #DFE8F0 100%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.text-aco-escuro {
+  background: linear-gradient(115deg, #46617B 0%, #14508F 45%, #6E8CA8 75%, #2C557E 100%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---- Liquid glass (nav sobre o hero, de ponta a ponta) ---- */
+.glass-nav {
+  background: rgba(11, 42, 78, 0.38);
+  backdrop-filter: blur(28px) saturate(1.5);
+  -webkit-backdrop-filter: blur(28px) saturate(1.5);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+  transition: background 500ms ease, box-shadow 500ms ease, border-color 500ms ease;
+}
+.glass-nav.rolou {
+  background: rgba(10, 38, 70, 0.78);
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 18px 40px -18px rgba(8, 29, 51, 0.55);
+}
+.glass-chip {
+  background: rgba(8, 29, 51, 0.35);
+  backdrop-filter: blur(12px) saturate(1.3);
+  -webkit-backdrop-filter: blur(12px) saturate(1.3);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+/* ---- Links da nav ---- */
+.nav-link { position: relative; }
+.nav-link::after {
+  content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 1px;
+  background: linear-gradient(90deg, #C3CEDA, rgba(195,206,218,0.2));
+  transition: width 0.3s ease;
+}
+.nav-link:hover::after, .nav-link[aria-current="page"]::after { width: 100%; }
+.nav-link[aria-current="page"] { color: #fff; }
+
+/* ---- Botões ---- */
+.btn-principal {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+  padding: 0.95rem 2.1rem; border-radius: 9999px;
+  background: linear-gradient(135deg, #1D5FA5, #14508F 55%, #0E3C6E);
+  color: #fff; font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase;
+  font-weight: 400; text-decoration: none; border: 1px solid rgba(255,255,255,0.18);
+  box-shadow: 0 12px 34px -10px rgba(20, 80, 143, 0.65);
+  transition: all 400ms cubic-bezier(0.25, 1, 0.5, 1);
+}
+.btn-principal:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 18px 44px -10px rgba(20, 80, 143, 0.8); letter-spacing: 0.15em; }
+.btn-ghost {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  padding: 0.75rem 1.6rem; border-radius: 9999px;
+  border: 1px solid rgba(255,255,255,0.35); color: rgba(255,255,255,0.92);
+  font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase;
+  backdrop-filter: blur(10px); background: rgba(255,255,255,0.06);
+  transition: all 400ms cubic-bezier(0.25,1,0.5,1); text-decoration: none; cursor: pointer;
+}
+.btn-ghost:hover { background: rgba(255,255,255,0.94); color: var(--ink); border-color: rgba(255,255,255,0.9); transform: translateY(-2px); }
+.btn-ghost-escuro {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  padding: 0.75rem 1.6rem; border-radius: 9999px;
+  border: 1px solid rgba(8,29,51,0.22); color: rgba(8,29,51,0.85);
+  font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase;
+  background: rgba(8,29,51,0.03);
+  transition: all 400ms cubic-bezier(0.25,1,0.5,1); text-decoration: none; cursor: pointer;
+}
+.btn-ghost-escuro:hover { background: var(--ink); color: #fff; border-color: var(--ink); transform: translateY(-2px); }
+
+/* ---- Reveal on scroll ---- */
+@keyframes revelaSobe {
+  from { opacity: 0; transform: translateY(36px); filter: blur(6px); }
+  to   { opacity: 1; transform: translateY(0);    filter: blur(0); }
+}
+.reveal { opacity: 0; }
+.reveal.ativo { animation: revelaSobe 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.d-100 { animation-delay: 0.1s; } .d-200 { animation-delay: 0.2s; }
+.d-300 { animation-delay: 0.3s; } .d-400 { animation-delay: 0.4s; } .d-500 { animation-delay: 0.5s; }
+
+/* ---- Cards ---- */
+.card-lift { transition: transform 0.4s cubic-bezier(0.25,1,0.5,1), box-shadow 0.4s ease, border-color 0.4s ease; }
+.card-lift:hover { transform: translateY(-6px); box-shadow: 0 26px 60px -14px rgba(8,29,51,0.16); border-color: rgba(20,80,143,0.35); }
+
+/* ---- Marquee de áreas ---- */
+@keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+.animate-marquee { animation: marquee 42s linear infinite; will-change: transform; }
+.marquee-mask {
+  mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+}
+
+/* ---- Scroll indicator ---- */
+@keyframes pulsaScroll { 0%,100%{transform:translateY(0);opacity:1} 50%{transform:translateY(6px);opacity:0.4} }
+.scroll-indicator { animation: pulsaScroll 2s ease-in-out infinite; }
+
+/* ---- Noise sutil ---- */
+body::before {
+  content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 9999; opacity: 0.016;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---- WhatsApp flutuante ---- */
+.whats-float {
+  position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 60;
+  width: 3.4rem; height: 3.4rem; border-radius: 9999px;
+  background: linear-gradient(135deg, #25D366, #1DA851);
+  display: flex; align-items: center; justify-content: center; color: #fff;
+  box-shadow: 0 14px 34px -8px rgba(29, 168, 81, 0.6);
+  transition: transform 0.3s cubic-bezier(0.25,1,0.5,1);
+}
+.whats-float:hover { transform: scale(1.08) translateY(-2px); }
+
+/* ---- Menu mobile ---- */
+#menu-mobile { display: none; }
+#menu-mobile.aberto { display: block; }
+
+/* ---- Drawer de consulta de processo ---- */
+#drawer-backdrop {
+  position: fixed; inset: 0; z-index: 70;
+  background: rgba(8, 29, 51, 0.55);
+  backdrop-filter: blur(6px);
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+#drawer-backdrop.aberto { opacity: 1; pointer-events: auto; }
+#drawer-consulta {
+  position: fixed; top: 0; right: 0; bottom: 0; z-index: 71;
+  width: min(28rem, 100vw);
+  background: #fff;
+  box-shadow: -30px 0 80px -20px rgba(8, 29, 51, 0.4);
+  transform: translateX(100%);
+  transition: transform 0.45s cubic-bezier(0.25, 1, 0.5, 1);
+  display: flex; flex-direction: column;
+}
+#drawer-consulta.aberto { transform: translateX(0); }
+.campo {
+  width: 100%; border: 1px solid rgba(8, 29, 51, 0.18); border-radius: 1rem;
+  padding: 0.85rem 1.1rem; font-size: 0.95rem; color: #16222F;
+  background: #F8FAFC; outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  font-family: 'Geist', sans-serif;
+}
+.campo:focus { border-color: #14508F; box-shadow: 0 0 0 3px rgba(20, 80, 143, 0.12); }
+.campo.invalido { border-color: #DC2626; box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.08); }
+@media (prefers-reduced-motion: reduce) {
+  #drawer-consulta, #drawer-backdrop { transition: none; }
+}
+
+/* ---- Foco visível e movimento reduzido ---- */
+a:focus-visible, button:focus-visible {
+  outline: 2px solid #4A8FD4; outline-offset: 3px; border-radius: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1 !important; }
+  .reveal.ativo, .animate-marquee, .scroll-indicator { animation: none !important; }
+  .card-lift, .btn-principal, .btn-ghost, .btn-ghost-escuro { transition: none; }
+}
+</style>
+</head>
+
+<body class="page-home">
+
+<!-- ============ NAV ============ -->
+<nav id="nav-principal" class="glass-nav fixed top-0 left-0 right-0 z-50" aria-label="Navegação principal">
+  <div class="flex h-16 md:h-[4.5rem] max-w-7xl mx-auto px-5 md:px-8 items-center justify-between">
+    <a href="#inicio" class="flex items-center shrink-0" aria-label="Cruz e Melo Advogados — início">
+      <img src="assets/logo-branco.png" alt="Cruz e Melo Advogados" class="h-7 md:h-8 w-auto">
+    </a>
+
+    <div class="hidden lg:flex gap-8 text-sm text-white/70 items-center">
+      <a href="#inicio" class="nav-link transition-colors" aria-current="page">Home</a>
+      <a href="#consulta" class="nav-link hover:text-white transition-colors">Consultar Processo</a>
+      <a href="#areas" class="nav-link hover:text-white transition-colors">Áreas de Atuação</a>
+      <a href="#sobre" class="nav-link hover:text-white transition-colors">Quem Somos</a>
+      <a href="#depoimentos" class="nav-link hover:text-white transition-colors">Depoimentos</a>
+      <a href="#equipe" class="nav-link hover:text-white transition-colors">Equipe</a>
+      <a href="https://cruzadvocacia.net.br/blog/" class="nav-link hover:text-white transition-colors">Blog</a>
+    </div>
+
+    <div class="flex items-center gap-3">
+      <a href="#canais-oficiais" class="hidden sm:inline-flex btn-ghost !py-2.5 !px-5 text-xs">
+        <iconify-icon icon="solar:phone-calling-linear" width="15" aria-hidden="true"></iconify-icon>
+        Fale Conosco
+      </a>
+      <button id="btn-menu" class="lg:hidden text-white/85 hover:text-white transition-colors p-1" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
+        <iconify-icon icon="solar:hamburger-menu-linear" width="24" aria-hidden="true"></iconify-icon>
+      </button>
+    </div>
+  </div>
+
+  <!-- Menu mobile -->
+  <div id="menu-mobile" class="px-6 pb-6 border-t border-white/15 mt-1">
+    <div class="flex flex-col gap-4 pt-5 text-sm text-white/80">
+      <a href="#inicio" class="hover:text-white transition-colors">Home</a>
+      <a href="#consulta" class="hover:text-white transition-colors">Consultar Processo</a>
+      <a href="#areas" class="hover:text-white transition-colors">Áreas de Atuação</a>
+      <a href="#sobre" class="hover:text-white transition-colors">Quem Somos</a>
+      <a href="#depoimentos" class="hover:text-white transition-colors">Depoimentos</a>
+      <a href="#equipe" class="hover:text-white transition-colors">Equipe</a>
+      <a href="#canais-oficiais" class="hover:text-white transition-colors">Canais Oficiais</a>
+      <a href="https://cruzadvocacia.net.br/blog/" class="hover:text-white transition-colors">Blog</a>
+      <a href="https://api.whatsapp.com/send?phone=554733734583" class="btn-principal !py-3 mt-2 text-center">Falar com um Advogado</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header id="inicio" class="relative min-h-screen flex items-end overflow-hidden bg-[#0E3C6E]">
+  <!-- Foto da recepção -->
+  <img src="assets/hero3.jpg" alt="Trabalhador industrial com o braço engessado em ambiente fabril, olhando adiante com esperança" class="absolute inset-0 w-full h-full object-cover object-[center_30%]">
+  <!-- Véus de legibilidade -->
+  <div class="absolute inset-0 bg-gradient-to-t from-[#081D33]/90 from-[3%] via-[#081D33]/30 via-[26%] to-transparent to-[55%]"></div>
+  <!-- Véu extra no mobile: a foto vira pano de fundo e os CTAs ganham protagonismo -->
+  <div class="absolute inset-0 bg-[#081D33]/35 md:hidden"></div>
+
+  <!-- Conteúdo (ancorado abaixo do logo da parede) -->
+  <div class="relative z-10 w-full max-w-4xl mx-auto px-6 pb-10 md:pb-12 pt-28 text-center flex flex-col items-center justify-end min-h-screen">
+    <span class="reveal ativo inline-block uppercase text-[0.68rem] md:text-xs tracking-[0.24em] text-[#DAE7F5] glass-chip rounded-full mb-7 px-5 py-2">
+      Especialistas em Direito Previdenciário
+    </span>
+    <div class="reveal ativo d-200 flex flex-wrap gap-4 justify-center items-center">
+      <a href="https://api.whatsapp.com/send?phone=554733734583" class="btn-principal">
+        <iconify-icon icon="solar:chat-round-call-linear" width="17" aria-hidden="true"></iconify-icon>
+        Falar com um Advogado
+      </a>
+      <a href="#areas" class="btn-ghost">
+        Nossas áreas de atuação
+        <iconify-icon icon="solar:arrow-down-linear" width="15" aria-hidden="true"></iconify-icon>
+      </a>
+    </div>
+    <!-- Atalhos: consulta de processo e canais oficiais -->
+    <div class="reveal ativo d-400 flex flex-wrap gap-2.5 justify-center mt-6 max-w-3xl" aria-label="Atalhos úteis">
+      <button id="btn-abrir-consulta-hero" class="glass-chip rounded-full px-4 py-2 flex items-center gap-2 text-white/80 hover:text-white hover:bg-white/10 transition-colors cursor-pointer">
+        <iconify-icon icon="solar:document-text-linear" width="15" class="text-[#9FC2E8]" aria-hidden="true"></iconify-icon>
+        <span class="text-[0.65rem] tracking-[0.16em] uppercase">Consultar Processo</span>
+      </button>
+      <a href="#canais-oficiais" class="glass-chip rounded-full px-4 py-2 flex items-center gap-2 text-white/80 hover:text-white hover:bg-white/10 transition-colors no-underline">
+        <iconify-icon icon="solar:shield-check-linear" width="15" class="text-[#9FC2E8]" aria-hidden="true"></iconify-icon>
+        <span class="text-[0.65rem] tracking-[0.16em] uppercase">Números Oficiais</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MISSÃO ============ -->
+<section class="bg-white py-20 md:py-28 px-6 text-center">
+  <div class="max-w-4xl mx-auto">
+    <span class="reveal inline-block uppercase text-[0.68rem] tracking-[0.24em] text-[#14508F] border border-[#14508F]/25 rounded-full px-4 py-1.5 mb-7 bg-[#14508F]/5">Nossa missão</span>
+    <h1 class="reveal d-100 font-news font-light leading-[1.2] text-[#081D33]" style="font-size: clamp(1.8rem, 3.4vw, 2.9rem)">
+      Restaurar a <em class="text-aco-escuro not-italic">dignidade e justiça</em> para você, que teve seus direitos negados pelo INSS.
+    </h1>
+    <p class="reveal d-200 text-slate-500 leading-relaxed max-w-2xl mx-auto mt-6" style="font-size: clamp(0.9rem, 1.5vw, 1.05rem)">
+      Tenha acesso às soluções jurídicas personalizadas através de um escritório especializado em direito previdenciário.
+    </p>
+  </div>
+</section>
+
+<!-- ============ FAIXA DE CONFIANÇA ============ -->
+<section class="bg-white border-y border-slate-200/70 py-8 px-6" aria-label="Credibilidade">
+  <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+    <a href="https://www.google.com/localservices/prolist?spp=Cg0vZy8xMWcxZ3FoczFo&source=sh/x/loc/srv/m1/0&kgs=7a10f3cd9e5b4110&src=2&slp=UhUIARIREg8iDS9nLzExZzFncWhzMWg" class="reveal flex flex-col items-center gap-1.5 no-underline group">
+      <div class="flex items-center gap-1 text-amber-400" aria-label="Cinco estrelas no Google">
+        <iconify-icon icon="solar:star-bold" width="16"></iconify-icon><iconify-icon icon="solar:star-bold" width="16"></iconify-icon><iconify-icon icon="solar:star-bold" width="16"></iconify-icon><iconify-icon icon="solar:star-bold" width="16"></iconify-icon><iconify-icon icon="solar:star-bold" width="16"></iconify-icon>
+      </div>
+      <p class="text-sm text-slate-600 group-hover:text-[#14508F] transition-colors">Avaliações verificadas no <span class="font-medium">Google</span></p>
+    </a>
+    <div class="reveal d-100 flex flex-col items-center gap-1.5">
+      <iconify-icon icon="solar:diploma-verified-linear" width="22" class="text-[#14508F]" aria-hidden="true"></iconify-icon>
+      <p class="text-sm text-slate-600">Equipe especializada em <span class="font-medium">Direito Previdenciário</span></p>
+    </div>
+    <div class="reveal d-200 flex flex-col items-center gap-1.5">
+      <iconify-icon icon="solar:map-point-linear" width="22" class="text-[#14508F]" aria-hidden="true"></iconify-icon>
+      <p class="text-sm text-slate-600">Jaraguá do Sul – SC · <span class="font-medium">Seg a Sex, 9h às 18h</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONSULTE SEU PROCESSO ============ -->
+<section id="consulta" data-ancora-ajuste="-48" class="py-14 px-6 bg-[--off]">
+  <div class="max-w-6xl mx-auto">
+    <div class="reveal relative overflow-hidden rounded-[2rem] px-8 py-10 md:px-14 md:py-12 flex flex-col md:flex-row items-start md:items-center gap-8 md:gap-12" style="background: linear-gradient(140deg, #081D33, #0E3C6E 65%, #14508F 130%)">
+      <div class="absolute -top-24 -right-16 w-72 h-72 rounded-full bg-[#4A8FD4]/15 blur-3xl" aria-hidden="true"></div>
+      <div class="flex-1 relative">
+        <span class="inline-block uppercase text-[0.68rem] tracking-[0.24em] text-[#BFD6EE] glass-chip rounded-full px-4 py-1.5 mb-5">Área do cliente</span>
+        <h2 class="font-news font-light text-white leading-tight mb-3" style="font-size: clamp(1.6rem, 3vw, 2.2rem)">
+          Consulte o andamento do <em class="text-aco not-italic">seu processo</em>
+        </h2>
+        <p class="text-white/70 text-sm md:text-[0.95rem] leading-relaxed max-w-xl">
+          Acompanhe seu processo de forma rápida e segura: basta informar seu CPF e data de nascimento.
+        </p>
+      </div>
+      <div class="relative shrink-0">
+        <button id="btn-abrir-consulta" class="btn-principal !bg-none" style="background: #fff; color: #0E3C6E; box-shadow: 0 14px 40px -12px rgba(0,0,0,0.35)">
+          <iconify-icon icon="solar:document-text-linear" width="17" aria-hidden="true"></iconify-icon>
+          Consultar processo
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÁREAS DE ATUAÇÃO ============ -->
+<section id="areas" class="py-24 md:py-28 px-6 bg-[--off]">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <span class="reveal inline-block uppercase text-[0.68rem] tracking-[0.24em] text-[#14508F] border border-[#14508F]/25 rounded-full px-4 py-1.5 mb-5 bg-[#14508F]/5">Nossas áreas de atuação</span>
+      <h2 class="reveal d-100 font-news font-light leading-tight text-[#081D33]" style="font-size: clamp(1.9rem, 4vw, 2.8rem)">
+        O caminho até o seu <em class="text-aco-escuro not-italic">benefício</em>
+      </h2>
+      <p class="reveal d-200 text-slate-500 mt-4 leading-relaxed">Atuação técnica e humanizada em cada etapa do seu processo junto ao INSS.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- Card -->
+      <article class="reveal card-lift bg-white rounded-3xl border border-slate-200/80 p-8 flex flex-col">
+        <div class="w-12 h-12 rounded-2xl bg-[#14508F]/8 border border-[#14508F]/15 flex items-center justify-center mb-6">
+          <iconify-icon icon="solar:shield-plus-linear" width="24" class="text-[#14508F]" aria-hidden="true"></iconify-icon>
+        </div>
+        <h3 class="font-news text-xl text-[#081D33] mb-2.5">Auxílio Acidente</h3>
+        <p class="text-sm text-slate-500 leading-relaxed flex-1">É um benefício previdenciário de caráter indenizatório, sendo devido ao segurado que se acidentou.</p>
+        <a href="https://cruzadvocacia.net.br/areas-de-atuacao/auxilio-acidente-2/" class="inline-flex items-center gap-2 text-sm text-[#14508F] mt-6 group no-underline">
+          Ver mais <iconify-icon icon="solar:arrow-right-linear" width="15" class="transition-transform group-hover:translate-x-1" aria-hidden="true"></iconify-icon>
+        </a>
+      </article>
+
+      <article class="reveal d-100 card-lift bg-white rounded-3xl border border-slate-200/80 p-8 flex flex-col">
+        <div class="w-12 h-12 rounded-2xl bg-[#14508F]/8 border border-[#14508F]/15 flex items-center justify-center mb-6">
+          <iconify-icon icon="solar:heart-pulse-linear" width="24" class="text-[#14508F]" aria-hidden="true"></iconify-icon>
+        </div>
+        <h3 class="font-news text-xl text-[#081D33] mb-2.5">Auxílio Doença</h3>
+        <p class="text-sm text-slate-500 leading-relaxed flex-1">É um benefício previdenciário pago pelo INSS às pessoas que estão incapacitadas para o trabalho.</p>
+        <a href="https://cruzadvocacia.net.br/areas-de-atuacao/auxilio-doenca-2/" class="inline-flex items-center gap-2 text-sm text-[#14508F] mt-6 group no-underline">
+          Ver mais <iconify-icon icon="solar:arrow-right-linear" width="15" class="transition-transform group-hover:translate-x-1" aria-hidden="true"></iconify-icon>
+        </a>
+      </article>
+
+      <article class="reveal d-200 card-lift bg-white rounded-3xl border border-slate-200/80 p-8 flex flex-col">
+        <div class="w-12 h-12 rounded-2xl bg-[#14508F]/8 border border-[#14508F]/15 flex items-center justify-center mb-6">
+          <iconify-icon icon="solar:leaf-linear" width="24" class="text-[#14508F]" aria-hidden="true"></iconify-icon>
+        </div>
+        <h3 class="font-news text-xl text-[#081D33] mb-2.5">Aposentadoria Rural</h3>
+        <p class="text-sm text-slate-500 leading-relaxed flex-1">Essa modalidade de aposentadoria é destinada às pessoas que trabalham no meio rural.</p>
+        <a href="https://cruzadvocacia.net.br/areas-de-atuacao/aposentadoria-rural/" class="inline-flex items-center gap-2 text-sm text-[#14508F] mt-6 group no-underline">
+          Ver mais <iconify-icon icon="solar:arrow-right-linear" width="15" class="transition-transform group-hover:translate-x-1" aria-hidden="true"></iconify-icon>
+        </a>
+      </article>
+
+      <article class="reveal card-lift bg-white rounded-3xl border border-slate-200/80 p-8 flex flex-col">
+        <div class="w-12 h-12 rounded-2xl bg-[#14508F]/8 border border-[#14508F]/15 flex items-center justify-center mb-6">
+          <iconify-icon icon="solar:star-shine-linear" width="24" class="text-[#14508F]" aria-hidden="true"></iconify-icon>
+        </div>
+        <h3 class="font-news text-xl text-[#081D33] mb-2.5">Aposentadoria Especial</h3>
+        <p class="text-sm text-slate-500 leading-relaxed flex-1">Essa modalidade de aposentadoria é destinada ao trabalhador que exerce suas atividades laborais expostas a agentes nocivos.</p>
+        <a href="https://cruzadvocacia.net.br/areas-de-atuacao/aposentadoria-especial/" class="inline-flex items-center gap-2 text-sm text-[#14508F] mt-6 group no-underline">
+          Ver mais <iconify-icon icon="solar:arrow-right-linear" width="15" class="transition-transform group-hover:translate-x-1" aria-hidden="true"></iconify-icon>
+        </a>
+      </article>
+
+      <article class="reveal d-100 card-lift bg-white rounded-3xl border border-slate-200/80 p-8 flex flex-col">
+        <div class="w-12 h-12 rounded-2xl bg-[#14508F]/8 border border-[#14508F]/15 flex items-center justify-center mb-6">
+          <iconify-icon icon="solar:calendar-linear" width="24" class="text-[#14508F]" aria-hidden="true"></iconify-icon>
+        </div>
+        <h3 class="font-news text-xl text-[#081D33] mb-2.5">Aposentadoria por Idade</h3>
+        <p class="text-sm text-slate-500 leading-relaxed flex-1">Os segurados que possuírem 180 contribuições mensais (15 anos) e completarem a idade mínima têm direito ao benefício.</p>
+        <a href="https://cruzadvocacia.net.br/areas-de-atuacao/aposentadoria-por-idade/" class="inline-flex items-center gap-2 text-sm text-[#14508F] mt-6 group no-underline">
+          Ver mais <iconify-icon icon="solar:arrow-right-linear" width="15" class="transition-transform group-hover:translate-x-1" aria-hidden="true"></iconify-icon>
+        </a>
+      </article>
+
+      <article class="reveal d-200 card-lift bg-white rounded-3xl border border-slate-200/80 p-8 flex flex-col">
+        <div class="w-12 h-12 rounded-2xl bg-[#14508F]/8 border border-[#14508F]/15 flex items-center justify-center mb-6">
+          <iconify-icon icon="solar:hand-heart-linear" width="24" class="text-[#14508F]" aria-hidden="true"></iconify-icon>
+        </div>
+        <h3 class="font-news text-xl text-[#081D33] mb-2.5">Benefício de Prestação Continuada – BPC</h3>
+        <p class="text-sm text-slate-500 leading-relaxed flex-1">Também conhecido como LOAS, tem o objetivo de garantir um salário-mínimo mensal a quem tem direito.</p>
+        <a href="https://cruzadvocacia.net.br/areas-de-atuacao/beneficio-de-prestacao-continuada-bpc/" class="inline-flex items-center gap-2 text-sm text-[#14508F] mt-6 group no-underline">
+          Ver mais <iconify-icon icon="solar:arrow-right-linear" width="15" class="transition-transform group-hover:translate-x-1" aria-hidden="true"></iconify-icon>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOBRE (tela única: foto em cima, texto embaixo) ============ -->
+<section id="sobre" class="relative min-h-screen flex flex-col overflow-hidden" style="background: linear-gradient(180deg, #081D33 55%, #0E3C6E 110%)">
+  <!-- Introdução: recepção do escritório -->
+  <div class="relative flex-1 min-h-[360px]">
+    <img src="assets/hero2.jpg" alt="Sócios do Cruz e Melo Advogados na recepção do escritório, diante da parede azul com o logo em aço" class="absolute inset-0 w-full h-full object-cover object-[center_45%]">
+    <div class="absolute inset-0 bg-gradient-to-t from-[#081D33] from-[3%] via-[#081D33]/40 via-[30%] to-[#081D33]/10"></div>
+    <!-- Título na base da imagem (região da mesa, abaixo do logo da parede) -->
+    <div class="absolute bottom-0 left-0 right-0 px-6 pb-5 md:pb-6 text-center">
+      <span class="reveal inline-block uppercase text-[0.68rem] tracking-[0.24em] text-[#BFD6EE] glass-chip rounded-full px-4 py-1.5 mb-4">Sobre o escritório</span>
+      <h2 class="reveal d-100 font-news font-light text-white leading-tight" style="font-size: clamp(1.7rem, 3vw, 2.4rem)">
+        Soluções jurídicas <em class="text-aco not-italic">estratégicas e personalizadas</em>
+      </h2>
+    </div>
+  </div>
+
+  <!-- Texto institucional compacto -->
+  <div class="shrink-0 max-w-5xl mx-auto px-6 pt-5 pb-9 md:pb-10 text-center">
+    <div class="reveal d-200 space-y-3 text-white/75 leading-relaxed" style="font-size: clamp(0.85rem, 1.3vw, 0.95rem)">
+      <p>O Cruz e Melo é um escritório especializado em oferecer soluções jurídicas estratégicas e personalizadas para nossos clientes.</p>
+      <p>Com uma equipe de profissionais altamente qualificados e experientes, atuamos com excelência em diversas áreas do direito, sempre pautados pela ética, compromisso e dedicação aos interesses de nossos clientes.</p>
+      <p>Nossa missão é garantir segurança jurídica e resultados efetivos através de uma atuação técnica, estratégica e humanizada.</p>
+    </div>
+    <div class="reveal d-300 mt-5 flex flex-wrap items-center justify-center gap-4">
+      <a href="https://api.whatsapp.com/send?phone=554733734583" class="btn-principal">
+        <iconify-icon icon="solar:chat-round-call-linear" width="17" aria-hidden="true"></iconify-icon>
+        Falar com um Advogado
+      </a>
+      <span class="glass-chip rounded-full px-5 py-2.5 text-white/80">
+        <span class="font-news text-aco text-lg">Ética &amp; dedicação</span>
+        <span class="text-[0.62rem] uppercase tracking-[0.2em] text-white/50 ml-2">em cada caso</span>
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEPOIMENTOS ============ -->
+<section id="depoimentos" class="py-24 md:py-28 px-6 bg-white">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <span class="reveal inline-block uppercase text-[0.68rem] tracking-[0.24em] text-[#14508F] border border-[#14508F]/25 rounded-full px-4 py-1.5 mb-5 bg-[#14508F]/5">Depoimentos</span>
+      <h2 class="reveal d-100 font-news font-light leading-tight text-[#081D33]" style="font-size: clamp(1.9rem, 4vw, 2.8rem)">
+        O que nossos clientes <em class="text-aco-escuro not-italic">estão dizendo</em>
+      </h2>
+      <p class="reveal d-200 text-slate-500 mt-4">Avaliações reais, verificadas no Google.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- Depoimento -->
+      <figure class="reveal card-lift bg-[--off] rounded-3xl border border-slate-200/80 p-7 flex flex-col">
+        <div class="flex items-center gap-1 text-amber-400 mb-4" aria-label="Cinco estrelas">
+          <iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+        </div>
+        <blockquote class="text-sm text-slate-600 leading-relaxed flex-1">"Foi uma satisfação ter sido atendido por esta empresa, empresa séria e que faz de tudo para ajudar seus clientes. Tenho somente que agradecer a empresa por ter dado tudo certo com o meu processo. Muito obrigado!!!"</blockquote>
+        <figcaption class="flex items-center justify-between mt-6 pt-5 border-t border-slate-200/70">
+          <div>
+            <p class="text-sm font-medium text-[#081D33]">Julia Maciel</p>
+            <p class="text-xs text-slate-400 mt-0.5">12/12/2025</p>
+          </div>
+          <iconify-icon icon="logos:google-icon" width="18" aria-label="Avaliação do Google"></iconify-icon>
+        </figcaption>
+      </figure>
+
+      <figure class="reveal d-100 card-lift bg-[--off] rounded-3xl border border-slate-200/80 p-7 flex flex-col">
+        <div class="flex items-center gap-1 text-amber-400 mb-4" aria-label="Cinco estrelas">
+          <iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+        </div>
+        <blockquote class="text-sm text-slate-600 leading-relaxed flex-1">"Excelente trabalho, em 7 meses desenrolaram processo garrados a mais de 6 anos."</blockquote>
+        <figcaption class="flex items-center justify-between mt-6 pt-5 border-t border-slate-200/70">
+          <div>
+            <p class="text-sm font-medium text-[#081D33]">Leandro Medeiros</p>
+            <p class="text-xs text-slate-400 mt-0.5">25/11/2025</p>
+          </div>
+          <iconify-icon icon="logos:google-icon" width="18" aria-label="Avaliação do Google"></iconify-icon>
+        </figcaption>
+      </figure>
+
+      <figure class="reveal d-200 card-lift bg-[--off] rounded-3xl border border-slate-200/80 p-7 flex flex-col">
+        <div class="flex items-center gap-1 text-amber-400 mb-4" aria-label="Cinco estrelas">
+          <iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+        </div>
+        <blockquote class="text-sm text-slate-600 leading-relaxed flex-1">"Cruz e Melo Advocacia, recomendo. Trabalham com seriedade e compromisso ao cliente. Muito satisfeita. Sucesso. Parabéns!"</blockquote>
+        <figcaption class="flex items-center justify-between mt-6 pt-5 border-t border-slate-200/70">
+          <div>
+            <p class="text-sm font-medium text-[#081D33]">Gisela Hinching</p>
+            <p class="text-xs text-slate-400 mt-0.5">08/12/2025</p>
+          </div>
+          <iconify-icon icon="logos:google-icon" width="18" aria-label="Avaliação do Google"></iconify-icon>
+        </figcaption>
+      </figure>
+
+      <figure class="reveal card-lift bg-[--off] rounded-3xl border border-slate-200/80 p-7 flex flex-col">
+        <div class="flex items-center gap-1 text-amber-400 mb-4" aria-label="Cinco estrelas">
+          <iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+        </div>
+        <blockquote class="text-sm text-slate-600 leading-relaxed flex-1">"Ótima experiência, me auxiliaram no processo do começo ao fim, recebi tudo que tinha direito!"</blockquote>
+        <figcaption class="flex items-center justify-between mt-6 pt-5 border-t border-slate-200/70">
+          <div>
+            <p class="text-sm font-medium text-[#081D33]">Adelson Maicon</p>
+            <p class="text-xs text-slate-400 mt-0.5">11/12/2025</p>
+          </div>
+          <iconify-icon icon="logos:google-icon" width="18" aria-label="Avaliação do Google"></iconify-icon>
+        </figcaption>
+      </figure>
+
+      <figure class="reveal d-100 card-lift bg-[--off] rounded-3xl border border-slate-200/80 p-7 flex flex-col">
+        <div class="flex items-center gap-1 text-amber-400 mb-4" aria-label="Cinco estrelas">
+          <iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+        </div>
+        <blockquote class="text-sm text-slate-600 leading-relaxed flex-1">"Muito bom, recomendo. Ganhei caso perdido, ótimo atendimento. Parabéns!"</blockquote>
+        <figcaption class="flex items-center justify-between mt-6 pt-5 border-t border-slate-200/70">
+          <div>
+            <p class="text-sm font-medium text-[#081D33]">Fabiana Zeferino</p>
+            <p class="text-xs text-slate-400 mt-0.5">17/12/2025</p>
+          </div>
+          <iconify-icon icon="logos:google-icon" width="18" aria-label="Avaliação do Google"></iconify-icon>
+        </figcaption>
+      </figure>
+
+      <figure class="reveal d-200 card-lift bg-[--off] rounded-3xl border border-slate-200/80 p-7 flex flex-col">
+        <div class="flex items-center gap-1 text-amber-400 mb-4" aria-label="Cinco estrelas">
+          <iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon><iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+        </div>
+        <blockquote class="text-sm text-slate-600 leading-relaxed flex-1">"Ótimos profissionais, recomendo muito. Podem confiar!"</blockquote>
+        <figcaption class="flex items-center justify-between mt-6 pt-5 border-t border-slate-200/70">
+          <div>
+            <p class="text-sm font-medium text-[#081D33]">Tatiane Zielinski</p>
+            <p class="text-xs text-slate-400 mt-0.5">03/12/2025</p>
+          </div>
+          <iconify-icon icon="logos:google-icon" width="18" aria-label="Avaliação do Google"></iconify-icon>
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="reveal text-center mt-10">
+      <a href="https://www.google.com/localservices/prolist?spp=Cg0vZy8xMWcxZ3FoczFo&source=sh/x/loc/srv/m1/0&kgs=7a10f3cd9e5b4110&src=2&slp=UhUIARIREg8iDS9nLzExZzFncWhzMWg" class="btn-ghost-escuro">
+        Ver mais avaliações no Google
+        <iconify-icon icon="solar:arrow-right-up-linear" width="15" aria-hidden="true"></iconify-icon>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EQUIPE ============ -->
+<section id="equipe" class="py-24 md:py-28 px-6 bg-[--off]">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <span class="reveal inline-block uppercase text-[0.68rem] tracking-[0.24em] text-[#14508F] border border-[#14508F]/25 rounded-full px-4 py-1.5 mb-5 bg-[#14508F]/5">Nossa equipe</span>
+      <h2 class="reveal d-100 font-news font-light leading-tight text-[#081D33]" style="font-size: clamp(1.9rem, 4vw, 2.8rem)">
+        Profissionais <em class="text-aco-escuro not-italic">experientes e comprometidos</em> com a excelência
+      </h2>
+    </div>
+
+    <!-- Advogados (destaque) -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-4xl mx-auto mb-12">
+      <figure class="reveal card-lift bg-white rounded-3xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/socio-1.jpg" alt="Dr. Jean Pablo Cruz" class="w-full h-72 object-cover object-top">
+        <figcaption class="p-5">
+          <p class="font-news text-lg text-[#081D33]">Dr. Jean Pablo Cruz</p>
+          <p class="text-xs uppercase tracking-[0.16em] text-[#14508F] mt-1">Advogado · OAB/SC 39.953</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal d-100 card-lift bg-white rounded-3xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/socio-2.jpg" alt="Dr. André Cleber" class="w-full h-72 object-cover object-top">
+        <figcaption class="p-5">
+          <p class="font-news text-lg text-[#081D33]">Dr. André Cleber</p>
+          <p class="text-xs uppercase tracking-[0.16em] text-[#14508F] mt-1">Advogado · OAB/SC 36.162</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal d-200 card-lift bg-white rounded-3xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/kelly_raquel__2x.webp" alt="Kelly Raquel" class="w-full h-72 object-cover object-top">
+        <figcaption class="p-5">
+          <p class="font-news text-lg text-[#081D33]">Kelly Raquel</p>
+          <p class="text-xs uppercase tracking-[0.16em] text-[#14508F] mt-1">Advogada · OAB/SC 34.635</p>
+        </figcaption>
+      </figure>
+    </div>
+
+    <!-- Demais integrantes -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4" id="grade-equipe">
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/bruna_heck.jpg" alt="Bruna Heck" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Bruna Heck</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Coordenadora Jurídica</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/ana_julia.jpg" alt="Ana Julia" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Ana Julia</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Assistente Jurídica</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/thomas_zipf.jpg" alt="Thomas Zipf" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Thomas Zipf</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Assistente Jurídico</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/erick_tomaz__2x.webp" alt="Erick Barbosa" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Erick Barbosa</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Assistente Jurídico</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/ana_valeria_2x.webp" alt="Ana Valeria" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Ana Valeria</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Assistente Comercial</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/reginaldo_2x.webp" alt="Reginaldo" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Reginaldo</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Assistente Comercial</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/priscila_2x.webp" alt="Priscila Batschauer" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Priscila Batschauer</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Assistente Comercial</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/celia_2x.webp" alt="Célia Cristina" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Célia Cristina</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Setor Financeiro</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/pamela_cruz_2x.webp" alt="Pamela Cruz" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Pamela Cruz</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Apoio Administrativo</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/rafaela_muller.jpg" alt="Rafaela Muller" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Rafaela Muller</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Assistente Administrativo</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/victoria.jpg" alt="Victoria" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Victoria</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Assistente Administrativo</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/luiza_vieira.jpg" alt="Luiza Vieira" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Luiza Vieira</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Assistente Administrativo</p>
+        </figcaption>
+      </figure>
+      <figure class="reveal card-lift bg-white rounded-2xl border border-slate-200/80 overflow-hidden text-center">
+        <img src="assets/anabelli_klaus.jpg" alt="Anabelli Klaus" class="w-full h-36 object-cover object-top">
+        <figcaption class="p-4">
+          <p class="text-sm font-medium text-[#081D33]">Anabelli Klaus</p>
+          <p class="text-[0.68rem] uppercase tracking-[0.12em] text-slate-400 mt-1">Assistente Administrativo</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CANAIS OFICIAIS (anti-golpe) ============ -->
+<section id="canais-oficiais" class="pt-24 pb-14 px-6 bg-[--off] min-h-screen flex flex-col justify-center">
+  <div class="max-w-6xl mx-auto w-full">
+    <div class="text-center max-w-3xl mx-auto mb-7">
+      <span class="reveal inline-block uppercase text-[0.68rem] tracking-[0.24em] text-[#14508F] border border-[#14508F]/25 rounded-full px-4 py-1.5 mb-4 bg-[#14508F]/5">Segurança</span>
+      <h2 class="reveal d-100 font-news font-light leading-tight text-[#081D33]" style="font-size: clamp(1.6rem, 2.4vw, 2.1rem)">
+        Nossos canais <em class="text-aco-escuro not-italic">oficiais</em> de atendimento
+      </h2>
+      <p class="reveal d-200 text-slate-500 mt-2.5 text-sm leading-relaxed">
+        Estes são os únicos números pelos quais a nossa equipe entra em contato. Confira sempre antes de responder.
+      </p>
+    </div>
+
+    <!-- Números verificados -->
+    <!-- ATENÇÃO: exceto o (47) 3373-4583, os números abaixo são EXEMPLOS (placeholders)
+         e devem ser substituídos pelos números oficiais reais antes de publicar. -->
+    <div id="lista-numeros" class="reveal grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 max-w-6xl mx-auto">
+      <!-- Número principal em destaque -->
+      <a href="https://api.whatsapp.com/send?phone=554733734583" class="card-lift sm:col-span-2 lg:col-span-4 rounded-2xl px-6 py-4 flex flex-wrap items-center gap-4 no-underline text-white" style="background: linear-gradient(135deg, #0E3C6E, #14508F 60%, #1D5FA5 130%)">
+        <div class="w-12 h-12 rounded-full bg-[#25D366] flex items-center justify-center shrink-0 shadow-lg">
+          <iconify-icon icon="mdi:whatsapp" width="26" class="text-white" aria-hidden="true"></iconify-icon>
+        </div>
+        <div class="flex-1 min-w-0">
+          <p class="font-news text-2xl md:text-[1.7rem] leading-none whitespace-nowrap">(47) 3373-4583</p>
+          <p class="text-[0.72rem] uppercase tracking-[0.18em] text-white/60 mt-1.5">Telefone e WhatsApp · Canal principal</p>
+        </div>
+        <span class="inline-flex items-center gap-1.5 text-[0.65rem] uppercase tracking-[0.12em] bg-white/12 border border-white/25 rounded-full px-3 py-1.5">
+          <iconify-icon icon="solar:verified-check-bold" width="14" class="text-[#8FD6A8]" aria-hidden="true"></iconify-icon>
+          Oficial
+        </span>
+      </a>
+      <a href="https://api.whatsapp.com/send?phone=5547991234501" class="card-lift bg-white rounded-xl border border-slate-200/80 px-4 py-3 flex items-center gap-3 no-underline">
+        <div class="w-9 h-9 rounded-full bg-[#25D366]/10 border border-[#25D366]/25 flex items-center justify-center shrink-0">
+          <iconify-icon icon="mdi:whatsapp" width="18" class="text-[#1DA851]" aria-hidden="true"></iconify-icon>
+        </div>
+        <div class="flex-1 min-w-0">
+          <p class="text-sm font-medium text-[#081D33] whitespace-nowrap">(47) 99123-4501</p>
+          <p class="text-[0.7rem] text-slate-400 mt-0.5 truncate">Atendimento</p>
+        </div>
+        <iconify-icon icon="solar:verified-check-bold" width="18" class="text-[#14508F] shrink-0" title="Número oficial" aria-label="Número oficial"></iconify-icon>
+      </a>
+      <a href="https://api.whatsapp.com/send?phone=5547991234502" class="card-lift bg-white rounded-xl border border-slate-200/80 px-4 py-3 flex items-center gap-3 no-underline">
+        <div class="w-9 h-9 rounded-full bg-[#25D366]/10 border border-[#25D366]/25 flex items-center justify-center shrink-0">
+          <iconify-icon icon="mdi:whatsapp" width="18" class="text-[#1DA851]" aria-hidden="true"></iconify-icon>
+        </div>
+        <div class="flex-1 min-w-0">
+          <p class="text-sm font-medium text-[#081D33] whitespace-nowrap">(47) 99123-4502</p>
+          <p class="text-[0.7rem] text-slate-400 mt-0.5 truncate">Comercial</p>
+        </div>
+        <iconify-icon icon="solar:verified-check-bold" width="18" class="text-[#14508F] shrink-0" title="Número oficial" aria-label="Número oficial"></iconify-icon>
+      </a>
+      <a href="https://api.whatsapp.com/send?phone=5547991234503" class="card-lift bg-white rounded-xl border border-slate-200/80 px-4 py-3 flex items-center gap-3 no-underline">
+        <div class="w-9 h-9 rounded-full bg-[#25D366]/10 border border-[#25D366]/25 flex items-center justify-center shrink-0">
+          <iconify-icon icon="mdi:whatsapp" width="18" class="text-[#1DA851]" aria-hidden="true"></iconify-icon>
+        </div>
+        <div class="flex-1 min-w-0">
+          <p class="text-sm font-medium text-[#081D33] whitespace-nowrap">(47) 99123-4503</p>
+          <p class="text-[0.7rem] text-slate-400 mt-0.5 truncate">Financeiro</p>
+        </div>
+        <iconify-icon icon="solar:verified-check-bold" width="18" class="text-[#14508F] shrink-0" title="Número oficial" aria-label="Número oficial"></iconify-icon>
+      </a>
+      <a href="https://api.whatsapp.com/send?phone=5547991234504" class="card-lift bg-white rounded-xl border border-slate-200/80 px-4 py-3 flex items-center gap-3 no-underline">
+        <div class="w-9 h-9 rounded-full bg-[#25D366]/10 border border-[#25D366]/25 flex items-center justify-center shrink-0">
+          <iconify-icon icon="mdi:whatsapp" width="18" class="text-[#1DA851]" aria-hidden="true"></iconify-icon>
+        </div>
+        <div class="flex-1 min-w-0">
+          <p class="text-sm font-medium text-[#081D33] whitespace-nowrap">(47) 99123-4504</p>
+          <p class="text-[0.7rem] text-slate-400 mt-0.5 truncate">Setor Jurídico</p>
+        </div>
+        <iconify-icon icon="solar:verified-check-bold" width="18" class="text-[#14508F] shrink-0" title="Número oficial" aria-label="Número oficial"></iconify-icon>
+      </a>
+      <a href="https://api.whatsapp.com/send?phone=5547991234505" class="card-lift bg-white rounded-xl border border-slate-200/80 px-4 py-3 flex items-center gap-3 no-underline">
+        <div class="w-9 h-9 rounded-full bg-[#25D366]/10 border border-[#25D366]/25 flex items-center justify-center shrink-0">
+          <iconify-icon icon="mdi:whatsapp" width="18" class="text-[#1DA851]" aria-hidden="true"></iconify-icon>
+        </div>
+        <div class="flex-1 min-w-0">
+          <p class="text-sm font-medium text-[#081D33] whitespace-nowrap">(47) 99123-4505</p>
+          <p class="text-[0.7rem] text-slate-400 mt-0.5 truncate">Agendamento</p>
+        </div>
+        <iconify-icon icon="solar:verified-check-bold" width="18" class="text-[#14508F] shrink-0" title="Número oficial" aria-label="Número oficial"></iconify-icon>
+      </a>
+      <a href="https://api.whatsapp.com/send?phone=5547991234506" class="card-lift bg-white rounded-xl border border-slate-200/80 px-4 py-3 flex items-center gap-3 no-underline">
+        <div class="w-9 h-9 rounded-full bg-[#25D366]/10 border border-[#25D366]/25 flex items-center justify-center shrink-0">
+          <iconify-icon icon="mdi:whatsapp" width="18" class="text-[#1DA851]" aria-hidden="true"></iconify-icon>
+        </div>
+        <div class="flex-1 min-w-0">
+          <p class="text-sm font-medium text-[#081D33] whitespace-nowrap">(47) 99123-4506</p>
+          <p class="text-[0.7rem] text-slate-400 mt-0.5 truncate">Perícias</p>
+        </div>
+        <iconify-icon icon="solar:verified-check-bold" width="18" class="text-[#14508F] shrink-0" title="Número oficial" aria-label="Número oficial"></iconify-icon>
+      </a>
+      <a href="https://api.whatsapp.com/send?phone=5547991234507" class="card-lift bg-white rounded-xl border border-slate-200/80 px-4 py-3 flex items-center gap-3 no-underline">
+        <div class="w-9 h-9 rounded-full bg-[#25D366]/10 border border-[#25D366]/25 flex items-center justify-center shrink-0">
+          <iconify-icon icon="mdi:whatsapp" width="18" class="text-[#1DA851]" aria-hidden="true"></iconify-icon>
+        </div>
+        <div class="flex-1 min-w-0">
+          <p class="text-sm font-medium text-[#081D33] whitespace-nowrap">(47) 99123-4507</p>
+          <p class="text-[0.7rem] text-slate-400 mt-0.5 truncate">Documentação</p>
+        </div>
+        <iconify-icon icon="solar:verified-check-bold" width="18" class="text-[#14508F] shrink-0" title="Número oficial" aria-label="Número oficial"></iconify-icon>
+      </a>
+      <a href="https://api.whatsapp.com/send?phone=5547991234508" class="card-lift bg-white rounded-xl border border-slate-200/80 px-4 py-3 flex items-center gap-3 no-underline">
+        <div class="w-9 h-9 rounded-full bg-[#25D366]/10 border border-[#25D366]/25 flex items-center justify-center shrink-0">
+          <iconify-icon icon="mdi:whatsapp" width="18" class="text-[#1DA851]" aria-hidden="true"></iconify-icon>
+        </div>
+        <div class="flex-1 min-w-0">
+          <p class="text-sm font-medium text-[#081D33] whitespace-nowrap">(47) 99123-4508</p>
+          <p class="text-[0.7rem] text-slate-400 mt-0.5 truncate">Recepção</p>
+        </div>
+        <iconify-icon icon="solar:verified-check-bold" width="18" class="text-[#14508F] shrink-0" title="Número oficial" aria-label="Número oficial"></iconify-icon>
+      </a>
+    </div>
+
+    <!-- Alerta anti-golpe -->
+    <div class="reveal d-200 max-w-6xl mx-auto mt-4 rounded-2xl border border-amber-300/60 bg-amber-50 px-5 py-4 flex gap-3.5">
+      <iconify-icon icon="solar:danger-triangle-linear" width="24" class="text-amber-500 shrink-0 mt-0.5" aria-hidden="true"></iconify-icon>
+      <div class="text-[0.85rem] leading-relaxed text-amber-900">
+        <p class="font-medium">Recebeu contato de um número diferente destes? Desconfie — pode ser golpe.</p>
+        <p class="text-amber-800/90 mt-1">
+          O Cruz e Melo Advogados <strong>nunca</strong> solicita pagamentos, transferências via Pix ou senhas para
+          liberação de benefícios por telefone ou WhatsApp. Em caso de dúvida, encerre a conversa e fale conosco
+          apenas pelos canais oficiais listados acima.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section id="contato" class="py-24 md:py-28 px-6 bg-white">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <span class="reveal inline-block uppercase text-[0.68rem] tracking-[0.24em] text-[#14508F] border border-[#14508F]/25 rounded-full px-4 py-1.5 mb-5 bg-[#14508F]/5">Entre em contato</span>
+      <h2 class="reveal d-100 font-news font-light leading-tight text-[#081D33]" style="font-size: clamp(1.9rem, 4vw, 2.8rem)">
+        Estamos prontos para <em class="text-aco-escuro not-italic">atender você</em>
+      </h2>
+      <p class="reveal d-200 text-slate-500 mt-4">Agende uma consulta e converse com a nossa equipe.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+      <!-- Informações -->
+      <div class="reveal grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <a href="https://maps.google.com/?q=R.+Domingos+Rodrigues+da+Nova,+462+-+Centro,+Jaraguá+do+Sul+-+SC,+89251-640" class="card-lift bg-[--off] rounded-3xl border border-slate-200/80 p-6 no-underline flex flex-col gap-3">
+          <iconify-icon icon="solar:map-point-linear" width="22" class="text-[#14508F]" aria-hidden="true"></iconify-icon>
+          <p class="text-xs uppercase tracking-[0.16em] text-slate-400">Endereço</p>
+          <p class="text-sm text-slate-600 leading-relaxed">R. Domingos Rodrigues da Nova, 462 – Sala 12<br>Centro, Jaraguá do Sul – SC<br>89251-640</p>
+        </a>
+        <a href="https://api.whatsapp.com/send?phone=554733734583" class="card-lift bg-[--off] rounded-3xl border border-slate-200/80 p-6 no-underline flex flex-col gap-3">
+          <iconify-icon icon="solar:phone-calling-linear" width="22" class="text-[#14508F]" aria-hidden="true"></iconify-icon>
+          <p class="text-xs uppercase tracking-[0.16em] text-slate-400">Telefone e WhatsApp</p>
+          <p class="text-sm text-slate-600">(47) 3373-4583</p>
+        </a>
+        <a href="mailto:contato.cruzemelo@cruzemelo.com.br" class="card-lift bg-[--off] rounded-3xl border border-slate-200/80 p-6 no-underline flex flex-col gap-3">
+          <iconify-icon icon="solar:letter-linear" width="22" class="text-[#14508F]" aria-hidden="true"></iconify-icon>
+          <p class="text-xs uppercase tracking-[0.16em] text-slate-400">E-mail</p>
+          <p class="text-sm text-slate-600 break-all">contato.cruzemelo@cruzemelo.com.br</p>
+        </a>
+        <div class="card-lift bg-[--off] rounded-3xl border border-slate-200/80 p-6 flex flex-col gap-3">
+          <iconify-icon icon="solar:clock-circle-linear" width="22" class="text-[#14508F]" aria-hidden="true"></iconify-icon>
+          <p class="text-xs uppercase tracking-[0.16em] text-slate-400">Horário</p>
+          <p class="text-sm text-slate-600">Segunda a sexta<br>9h às 18h</p>
+        </div>
+      </div>
+
+      <!-- Mapa -->
+      <div class="reveal d-200 rounded-3xl overflow-hidden border border-slate-200/80 min-h-[320px]">
+        <iframe
+          src="https://maps.google.com/maps?q=Cruz%20e%20Melo%20Advogados%2C%20R.%20Domingos%20Rodrigues%20da%20Nova%2C%20462%20-%20Centro%2C%20Jaragu%C3%A1%20do%20Sul%20-%20SC&z=16&output=embed"
+          class="w-full h-full min-h-[320px]" style="border:0" allowfullscreen loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="Mapa do escritório Cruz e Melo Advogados">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="relative py-20 px-6 overflow-hidden" style="background: linear-gradient(150deg, #0E3C6E, #14508F 60%, #1D5FA5 120%)">
+  <div class="max-w-3xl mx-auto text-center">
+    <h2 class="reveal font-news font-light text-white leading-tight mb-5" style="font-size: clamp(1.7rem, 3.6vw, 2.5rem)">
+      Teve seu benefício negado pelo INSS?<br><em class="text-aco not-italic">Nós podemos ajudar.</em>
+    </h2>
+    <p class="reveal d-100 text-white/70 mb-9">Fale agora com um advogado especialista em direito previdenciário.</p>
+    <div class="reveal d-200">
+      <a href="https://api.whatsapp.com/send?phone=554733734583" class="btn-principal !bg-none" style="background: #fff; color: #0E3C6E; box-shadow: 0 14px 40px -12px rgba(0,0,0,0.35)">
+        <iconify-icon icon="solar:chat-round-call-linear" width="17" aria-hidden="true"></iconify-icon>
+        Falar com um Advogado
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-[#081D33] text-white/60 pt-16 pb-8 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+      <div class="md:col-span-2">
+        <img src="assets/logo-branco.png" alt="Cruz e Melo Advogados" class="h-10 w-auto mb-5">
+        <p class="text-sm leading-relaxed max-w-sm">Escritório especializado em direito previdenciário. Atuação técnica, estratégica e humanizada para garantir os seus direitos junto ao INSS.</p>
+        <div class="flex gap-3 mt-6">
+          <a href="https://www.instagram.com/andrecleber.adv" class="w-10 h-10 rounded-full border border-white/15 flex items-center justify-center hover:bg-white/10 hover:border-white/30 transition-colors" aria-label="Instagram">
+            <iconify-icon icon="mdi:instagram" width="18" aria-hidden="true"></iconify-icon>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61551160822192" class="w-10 h-10 rounded-full border border-white/15 flex items-center justify-center hover:bg-white/10 hover:border-white/30 transition-colors" aria-label="Facebook">
+            <iconify-icon icon="mdi:facebook" width="18" aria-hidden="true"></iconify-icon>
+          </a>
+        </div>
+      </div>
+      <nav aria-label="Links do rodapé">
+        <p class="text-xs uppercase tracking-[0.2em] text-white/40 mb-5">Navegação</p>
+        <ul class="space-y-3 text-sm list-none p-0 m-0">
+          <li><a href="#inicio" class="hover:text-white transition-colors no-underline">Home</a></li>
+          <li><a href="#consulta" class="hover:text-white transition-colors no-underline">Consultar Processo</a></li>
+          <li><a href="#areas" class="hover:text-white transition-colors no-underline">Áreas de Atuação</a></li>
+          <li><a href="#sobre" class="hover:text-white transition-colors no-underline">Quem Somos</a></li>
+          <li><a href="#depoimentos" class="hover:text-white transition-colors no-underline">Depoimentos</a></li>
+          <li><a href="#equipe" class="hover:text-white transition-colors no-underline">Equipe</a></li>
+          <li><a href="#canais-oficiais" class="hover:text-white transition-colors no-underline">Canais Oficiais</a></li>
+          <li><a href="https://cruzadvocacia.net.br/blog/" class="hover:text-white transition-colors no-underline">Blog</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="text-xs uppercase tracking-[0.2em] text-white/40 mb-5">Contato</p>
+        <ul class="space-y-3 text-sm list-none p-0 m-0">
+          <li class="flex gap-2.5 items-start">
+            <iconify-icon icon="solar:map-point-linear" width="16" class="mt-0.5 shrink-0" aria-hidden="true"></iconify-icon>
+            R. Domingos Rodrigues da Nova, 462 – 12, Centro, Jaraguá do Sul – SC
+          </li>
+          <li class="flex gap-2.5 items-center">
+            <iconify-icon icon="solar:phone-calling-linear" width="16" class="shrink-0" aria-hidden="true"></iconify-icon>
+            (47) 3373-4583
+          </li>
+          <li class="flex gap-2.5 items-center">
+            <iconify-icon icon="solar:letter-linear" width="16" class="shrink-0" aria-hidden="true"></iconify-icon>
+            <span class="break-all">contato.cruzemelo@cruzemelo.com.br</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <p class="text-xs text-white/35 text-center pt-8">Todos os direitos reservados | Cruz e Melo Advogados – CNPJ: 33.927.931/0001-99</p>
+  </div>
+</footer>
+
+<!-- ============ DRAWER: CONSULTA DE PROCESSO ============ -->
+<div id="drawer-backdrop" aria-hidden="true"></div>
+<aside id="drawer-consulta" role="dialog" aria-modal="true" aria-labelledby="drawer-titulo" aria-hidden="true">
+  <!-- Cabeçalho -->
+  <div class="flex items-center justify-between px-7 py-6 border-b border-slate-200/80" style="background: linear-gradient(140deg, #081D33, #0E3C6E)">
+    <div>
+      <h3 id="drawer-titulo" class="font-news text-xl text-white">Consultar processo</h3>
+      <p class="text-xs text-white/60 mt-1">Informe seus dados para acompanhar o andamento</p>
+    </div>
+    <button id="btn-fechar-consulta" class="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center text-white/80 hover:text-white hover:bg-white/10 transition-colors" aria-label="Fechar consulta">
+      <iconify-icon icon="solar:close-circle-linear" width="20" aria-hidden="true"></iconify-icon>
+    </button>
+  </div>
+
+  <!-- Formulário -->
+  <form id="form-consulta" class="flex-1 overflow-y-auto px-7 py-7 flex flex-col gap-5" novalidate>
+    <div>
+      <label for="campo-cpf" class="block text-xs uppercase tracking-[0.14em] text-slate-500 mb-2">CPF</label>
+      <input id="campo-cpf" name="cpf" type="text" inputmode="numeric" autocomplete="off"
+             placeholder="000.000.000-00" maxlength="14" class="campo" required>
+      <p id="erro-cpf" class="hidden text-xs text-red-600 mt-1.5">Digite um CPF válido.</p>
+    </div>
+    <div>
+      <label for="campo-nascimento" class="block text-xs uppercase tracking-[0.14em] text-slate-500 mb-2">Data de nascimento</label>
+      <input id="campo-nascimento" name="nascimento" type="date" class="campo" required>
+      <p id="erro-nascimento" class="hidden text-xs text-red-600 mt-1.5">Informe sua data de nascimento.</p>
+    </div>
+
+    <button type="submit" id="btn-enviar-consulta" class="btn-principal w-full mt-2">
+      <iconify-icon icon="solar:magnifer-linear" width="16" aria-hidden="true"></iconify-icon>
+      Consultar
+    </button>
+
+    <!-- Resultado / avisos -->
+    <div id="consulta-resultado" class="hidden rounded-2xl border p-5 text-sm leading-relaxed"></div>
+
+    <p class="text-xs text-slate-400 leading-relaxed mt-auto pt-4 border-t border-slate-200/70">
+      <iconify-icon icon="solar:lock-keyhole-linear" width="12" class="inline-block mr-1 align-[-1px]" aria-hidden="true"></iconify-icon>
+      Seus dados são utilizados apenas para localizar o seu processo e não são armazenados neste site.
+      Em caso de dúvida, fale conosco pelo WhatsApp oficial (47) 3373-4583.
+    </p>
+  </form>
+</aside>
+
+<!-- WhatsApp flutuante -->
+<a href="https://api.whatsapp.com/send?phone=554733734583" class="whats-float" aria-label="Conversar no WhatsApp">
+  <iconify-icon icon="mdi:whatsapp" width="28" aria-hidden="true"></iconify-icon>
+</a>
+
+<script>
+// Nav: escurece ao rolar
+const nav = document.getElementById('nav-principal');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('rolou', window.scrollY > 40);
+}, { passive: true });
+
+// Menu mobile
+const btnMenu = document.getElementById('btn-menu');
+const menuMobile = document.getElementById('menu-mobile');
+btnMenu.addEventListener('click', () => {
+  const aberto = menuMobile.classList.toggle('aberto');
+  btnMenu.setAttribute('aria-expanded', String(aberto));
+});
+menuMobile.querySelectorAll('a').forEach(a =>
+  a.addEventListener('click', () => {
+    menuMobile.classList.remove('aberto');
+    btnMenu.setAttribute('aria-expanded', 'false');
+  })
+);
+
+// Âncoras internas: rolagem confiável mesmo com o hash já ativo na URL
+function rolarParaSecao(alvo) {
+  // Pousa a seção no topo da tela (por baixo do menu de vidro);
+  // data-ancora-ajuste (px, pode ser negativo) faz o ajuste fino por seção
+  const ajuste = parseInt(alvo.dataset.ancoraAjuste || '0', 10);
+  const topo = Math.max(0, alvo.getBoundingClientRect().top + window.scrollY + ajuste);
+  const origem = window.scrollY;
+  window.scrollTo({ top: topo, behavior: 'smooth' });
+  // Fallback: se o navegador não animar a rolagem, pula direto ao destino
+  setTimeout(() => {
+    if (Math.abs(window.scrollY - origem) < 4 && Math.abs(origem - topo) > 8) {
+      window.scrollTo({ top: topo, behavior: 'instant' });
+    }
+  }, 350);
+}
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const alvo = document.querySelector(a.getAttribute('href'));
+    if (!alvo) return;
+    e.preventDefault();
+    rolarParaSecao(alvo);
+    history.replaceState(null, '', a.getAttribute('href'));
+  });
+});
+
+// Scrollspy: destaca no menu a seção visível
+const linksNav = Array.from(document.querySelectorAll('#nav-principal .nav-link[href^="#"]'));
+const secoesNav = linksNav
+  .map(l => document.querySelector(l.getAttribute('href')))
+  .filter(Boolean);
+function atualizarNavAtiva() {
+  const ref = window.scrollY + window.innerHeight * 0.35;
+  let atual = secoesNav[0];
+  for (const s of secoesNav) {
+    if (s.offsetTop <= ref) atual = s;
+  }
+  linksNav.forEach(l => {
+    if (l.getAttribute('href') === '#' + atual.id) l.setAttribute('aria-current', 'page');
+    else l.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('scroll', atualizarNavAtiva, { passive: true });
+atualizarNavAtiva();
+
+// Reveal on scroll
+const observador = new IntersectionObserver(entradas => {
+  entradas.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('ativo'); observador.unobserve(e.target); }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.reveal:not(.ativo)').forEach(el => observador.observe(el));
+
+// ===================== Consulta de processo =====================
+// Quando a API estiver pronta, informe o endpoint aqui (ex.: 'https://api.exemplo.com.br/consulta').
+// O formulário envia POST em JSON: { "cpf": "00000000000", "nascimento": "AAAA-MM-DD" }
+const API_CONSULTA = '';
+
+const drawer = document.getElementById('drawer-consulta');
+const backdrop = document.getElementById('drawer-backdrop');
+const btnAbrir = document.getElementById('btn-abrir-consulta');
+const btnFechar = document.getElementById('btn-fechar-consulta');
+const campoCpf = document.getElementById('campo-cpf');
+const campoNasc = document.getElementById('campo-nascimento');
+const resultado = document.getElementById('consulta-resultado');
+
+function abrirDrawer() {
+  drawer.classList.add('aberto');
+  backdrop.classList.add('aberto');
+  drawer.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  setTimeout(() => campoCpf.focus(), 350);
+}
+function fecharDrawer() {
+  drawer.classList.remove('aberto');
+  backdrop.classList.remove('aberto');
+  drawer.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  btnAbrir.focus();
+}
+btnAbrir.addEventListener('click', abrirDrawer);
+document.getElementById('btn-abrir-consulta-hero').addEventListener('click', abrirDrawer);
+btnFechar.addEventListener('click', fecharDrawer);
+backdrop.addEventListener('click', fecharDrawer);
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && drawer.classList.contains('aberto')) fecharDrawer();
+});
+
+// Máscara de CPF (000.000.000-00)
+campoCpf.addEventListener('input', () => {
+  let v = campoCpf.value.replace(/\D/g, '').slice(0, 11);
+  v = v.replace(/(\d{3})(\d)/, '$1.$2').replace(/(\d{3})\.(\d{3})(\d)/, '$1.$2.$3').replace(/\.(\d{3})(\d{1,2})$/, '.$1-$2');
+  campoCpf.value = v;
+  campoCpf.classList.remove('invalido');
+  document.getElementById('erro-cpf').classList.add('hidden');
+});
+campoNasc.addEventListener('input', () => {
+  campoNasc.classList.remove('invalido');
+  document.getElementById('erro-nascimento').classList.add('hidden');
+});
+
+// Validação de CPF (dígitos verificadores)
+function cpfValido(cpf) {
+  cpf = cpf.replace(/\D/g, '');
+  if (cpf.length !== 11 || /^(\d)\1{10}$/.test(cpf)) return false;
+  for (const t of [9, 10]) {
+    let soma = 0;
+    for (let i = 0; i < t; i++) soma += parseInt(cpf[i]) * (t + 1 - i);
+    const resto = (soma * 10) % 11 % 10;
+    if (resto !== parseInt(cpf[t])) return false;
+  }
+  return true;
+}
+
+function mostrarResultado(tipo, html) {
+  resultado.classList.remove('hidden', 'border-red-200', 'bg-red-50', 'text-red-800', 'border-sky-200', 'bg-sky-50', 'text-sky-900', 'border-emerald-200', 'bg-emerald-50', 'text-emerald-900');
+  const estilos = {
+    erro:    ['border-red-200', 'bg-red-50', 'text-red-800'],
+    info:    ['border-sky-200', 'bg-sky-50', 'text-sky-900'],
+    sucesso: ['border-emerald-200', 'bg-emerald-50', 'text-emerald-900'],
+  };
+  resultado.classList.add(...estilos[tipo]);
+  resultado.innerHTML = html;
+}
+
+document.getElementById('form-consulta').addEventListener('submit', async e => {
+  e.preventDefault();
+  let valido = true;
+  if (!cpfValido(campoCpf.value)) {
+    campoCpf.classList.add('invalido');
+    document.getElementById('erro-cpf').classList.remove('hidden');
+    valido = false;
+  }
+  if (!campoNasc.value) {
+    campoNasc.classList.add('invalido');
+    document.getElementById('erro-nascimento').classList.remove('hidden');
+    valido = false;
+  }
+  if (!valido) return;
+
+  const btn = document.getElementById('btn-enviar-consulta');
+
+  if (!API_CONSULTA) {
+    // API ainda não conectada — orienta o cliente sem quebrar a experiência
+    mostrarResultado('info',
+      '<p class="font-medium mb-1">Consulta online em fase final de implantação.</p>' +
+      '<p>Enquanto isso, fale com a nossa equipe pelo WhatsApp oficial ' +
+      '<a href="https://api.whatsapp.com/send?phone=554733734583" class="underline font-medium">(47) 3373-4583</a> ' +
+      'para saber o andamento do seu processo.</p>');
+    return;
+  }
+
+  btn.disabled = true;
+  btn.style.opacity = '0.6';
+  try {
+    const resp = await fetch(API_CONSULTA, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ cpf: campoCpf.value.replace(/\D/g, ''), nascimento: campoNasc.value }),
+    });
+    if (!resp.ok) throw new Error('HTTP ' + resp.status);
+    const dados = await resp.json();
+    // Ajuste os campos abaixo conforme o retorno da API
+    mostrarResultado('sucesso',
+      '<p class="font-medium mb-1">Processo localizado.</p>' +
+      '<p>' + (dados.situacao || dados.status || 'Consulte os detalhes com a nossa equipe.') + '</p>');
+  } catch (erro) {
+    mostrarResultado('erro',
+      '<p class="font-medium mb-1">Não foi possível concluir a consulta agora.</p>' +
+      '<p>Tente novamente em instantes ou fale conosco pelo WhatsApp oficial ' +
+      '<a href="https://api.whatsapp.com/send?phone=554733734583" class="underline font-medium">(47) 3373-4583</a>.</p>');
+  } finally {
+    btn.disabled = false;
+    btn.style.opacity = '';
+  }
+});
+</script>
+
+</body>
+</html>
